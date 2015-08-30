@@ -1,0 +1,1 @@
+![workout details page ](https://0bwdqg.bl3301.livefilestore.com/y3mbKvdfxrkDyvO7kR3qCpDxUVJIZFLJlKgbzHUuRCAxljZSRvADLe53rjlZUngtnmg773ToczaKJ6LkgB9d6Yr-Q78Wf0sV_QqbjCBPonVx9QVgB25A9j5i1zwjMeJ9z0Hl8Kmvk0eHxYjWAb9pXHA0iC-Be7q4eibDOaFvx0l9FI/exercise%20directory_plans_details_huge_image_LIST%20%281%29.jpg?psid=1)
